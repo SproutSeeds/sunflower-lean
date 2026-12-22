@@ -1,0 +1,7 @@
+PASS tight scalar tests and one point multiplier in (1.24993, 1.24994)
+Residual counts 2746 30
+PASS 2746 minimal intersecting systems through 5 points, 30 equalities
+PASS 65814 candidate families, 3764 eligible through 4 points
+PASS 101191 point and lower endpoint choices, 587455 partitions
+PASS 185978 groups and 29521 empty complements
+Group counts [('AAA', 42997), ('AAB', 6036), ('AAE', 5730), ('ABB', 2388), ('ABE', 480), ('AEE', 16098), ('BBB', 33090), ('BBE', 3840), ('BEE', 12567), ('EEE', 62752)]

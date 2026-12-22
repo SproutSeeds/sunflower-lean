@@ -1,0 +1,1 @@
+PASS k=3 both choices, k=4, k>=5

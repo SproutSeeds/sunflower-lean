@@ -1,0 +1,77 @@
+version: "v0.4"
+project:
+  name: "Finite and asymptotic bounds for families avoiding sunflowers"
+  description: >-
+    For a family of subsets of n points without three distinct members having
+    equal pairwise intersections, bound the size by (5/4)(1+rho)^n, where rho
+    is the real cube root of 1-2/(3 sqrt(3)). The kernel may be empty. A second
+    bound tracks the sizes of the sets. A third statement gives the corresponding
+    upper bound on the minimum size forcing a sunflower.
+  authors: ["Cody Mitchell"]
+  responsible_maintainers: ["Cody Mitchell"]
+  license: Apache-2.0
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05D05", "05D40"]
+sources:
+  - title: "Finite and asymptotic bounds for families avoiding sunflowers"
+    authors: ["Cody Mitchell"]
+    type: preprint
+    relationship: formalizes
+    id: "https://github.com/SproutSeeds/erdos-problems/blob/erdos-857-v1.0.0/paper/problems/857/finite-bounds-v1/paper.pdf"
+    note: "Theorem A, both inequalities in (1), and the forcing convention on page 16."
+  - title: "Improved bounds for the Erdős–Szemerédi sunflower problem"
+    authors: ["Stefano Della Fiore"]
+    type: preprint
+    relationship: adapts
+    id: "https://doi.org/10.5281/zenodo.25411724"
+    note: "Local separators, degree sums, weighted double count and the exponential base of Theorem 2."
+  - title: "Erdős Problem 857"
+    type: website
+    relationship: background
+    id: "https://www.erdosproblems.com/857"
+related_formalizations:
+  - id: "https://github.com/stedellafiore/sunflower-lean/tree/d7abd36b21b9ba027e3d421a125535dccd6275b7"
+    relationship: builds-on
+    note: "The ten files in Sunflower.lean and Sunflower/ are copied intact with their Apache 2.0 license."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/d4399c9755950c03b62b547218037120d8d73865/FormalConjectures/ErdosProblems/857.lean"
+    relationship: adapts
+    note: "The third statement unfolds the minimal forcing size and pairwise kernel condition for k = 3."
+status:
+  scope: >-
+    Three compared results for all natural n, including zero. Other files give
+    supporting finite estimates, with a proof map in README.md. The general-k
+    and limiting arguments and numerical certificates are outside Comparator.
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "Codex"
+      tool_setup: >-
+        Interactive mathematical work, formal proof development and adversarial
+        checks using multiple AI sessions, local Lean 4.37.0, Mathlib, Python and proof replay.
+  notes: >-
+    Cody Mitchell directed the research and release. AI systems performed substantial
+    work on arguments, formalization, implementation, documentation and review.
+    Precise per-lemma model assignments, timing and cost were not tracked.
+    The upstream files have their own attribution, recorded in NOTICE.
+fidelity:
+  divergences: >-
+    In weighted, sqrt(1/3) is 1/sqrt(3) and the lower bound on x is multiplied
+    by the positive quantity 3 rho^2. The first two statements use finite sets.
+    The third uses sets and the infimum on the naturals. The paper's Theorem B
+    depends on additional arguments, which are outside these three statements.
+review:
+  status: unchecked
+  notes: >-
+    Local mathematical checks and automated review only. No independent human
+    refereeing, priority determination or registry acceptance is claimed.
+alignment:
+  namespace: SunflowerBounds
+  statements:
+    - {source: "Theorem A, cardinality", lean: SunflowerBounds.five_fourths, module: Solution}
+    - {source: "Theorem A, weighted", lean: SunflowerBounds.weighted, module: Solution}
+    - {source: "Theorem A, forcing consequence", lean: SunflowerBounds.forcing_bound, module: Solution}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and this software version together."
+title: "Finite and asymptotic bounds for families avoiding sunflowers (Lean companion)"
+authors:
+  - family-names: Mitchell
+    given-names: Cody
+    orcid: "https://orcid.org/0009-0003-1546-0552"
+version: "1.0.0"
+date-released: 2026-12-21
+license: Apache-2.0
+repository-code: "https://github.com/SproutSeeds/sunflower-lean"
+url: "https://github.com/SproutSeeds/sunflower-lean/tree/erdos-857-v1.0.0"
+preferred-citation:
+  type: report
+  title: "Finite and asymptotic bounds for families avoiding sunflowers"
+  authors:
+    - family-names: Mitchell
+      given-names: Cody
+      orcid: "https://orcid.org/0009-0003-1546-0552"
+  year: 2026
+  version: "1"
+  url: "https://github.com/SproutSeeds/erdos-problems/blob/erdos-857-v1.0.0/paper/problems/857/finite-bounds-v1/paper.pdf"

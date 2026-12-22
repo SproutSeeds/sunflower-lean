@@ -1,0 +1,20 @@
+name = "SunflowerBounds"
+defaultTargets = ["Sunflower", "Bounds", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Sunflower"
+
+[[lean_lib]]
+name = "Bounds"
+roots = ["Oriented", "Bias", "Covers", "Blocker", "FiveNumbers", "FiveCore", "FiveTail", "FiveDegrees", "FiveLattice", "FiveColumns", "FiveCombine", "FiveRows", "FiveGroup", "FivePartition", "FiveAverage", "FiveBound", "FiveAudit", "FiveRank", "FiveLimit", "OnSlice", "Incidence", "Partition", "Tails", "RankSum", "Mean", "ThreeWays", "Lubell", "Packed", "Permute", "Assign", "Blocks", "Mixed", "StirlingPair", "Tangent", "ErrorBound", "Ranges", "Convert", "Effective"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

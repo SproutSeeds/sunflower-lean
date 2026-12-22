@@ -1,0 +1,21 @@
+replaying FiveLimit
+replaying FiveRank
+replaying Effective
+replaying ThreeWays
+replaying Mean
+replaying Mixed
+replaying Solution
+PASS module replay
+PASS identical exports
+SHA256 eb9682bf13f31a8fd0d7859fdd1a6ca391cdc013df1497862a08dc9502931d1b
+Lean default kernel accepts the solution
+PASS leanchecker
+Lean default kernel accepts the solution
+PASS leanchecker-paranoid
+checked 44688 declarations
+PASS lean4lean
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 44691 declarations (--verified)
+PASS con-ron
+Checked 46671 declarations with no errors
+PASS nanoda

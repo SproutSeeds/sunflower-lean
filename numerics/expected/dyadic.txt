@@ -1,0 +1,5 @@
+PASS n >= 391200 using sums of powers, upper 1209997765353/10^12
+PASS n >= 12050000 using sums of powers, upper 1169999308100/10^12
+PASS n >= 3944000000 using sums of powers, upper 1149999737089/10^12
+PASS n >= 74600000000000000000000000000000 using sums of powers, upper 1143019999986/10^12
+PASS independent 448 bit dyadic threshold comparison

@@ -1,0 +1,8 @@
+PASS 65812 pairs with least admissible third indicator, 0 <= t <= 3
+PASS coefficient 7 sqrt(3q) / (12 log 2) < 1.144
+PASS layer N=200, ratio < 1.24655132
+PASS layer N=2000, ratio < 1.21850783
+PASS mixed n=1000, 758 block estimates, ratio < 1.23730376
+PASS mixed n=3000, 2282 block estimates, ratio < 1.23060526
+PASS rank M=100, 21 block estimates, ratio < 0.10419759
+PASS rank M=1000, 201 block estimates, ratio < 0.03273366

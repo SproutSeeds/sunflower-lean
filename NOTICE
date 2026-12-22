@@ -1,0 +1,15 @@
+Finite and asymptotic bounds for families avoiding sunflowers
+Copyright 2026 Cody Mitchell. Distributed under the Apache License, Version 2.0.
+
+Sunflower.lean and the nine Lean files in Sunflower/ are unchanged copies from
+Stefano Della Fiore, Improved bounds for the Erdős–Szemerédi sunflower problem.
+https://github.com/stedellafiore/sunflower-lean/tree/d7abd36b21b9ba027e3d421a125535dccd6275b7
+See UPSTREAM-LICENSE and the upstream formalization.yaml for provenance.
+The new proofs use that development's separator lemmas, normalization and counting method.
+
+The forcing formulation in Challenge.lean and Solution.lean adapts definitions
+from Formal Conjectures, Copyright 2026 The Formal Conjectures Authors,
+under the Apache License, Version 2.0. The definitions are expanded at k = 3.
+https://github.com/google-deepmind/formal-conjectures/tree/d4399c9755950c03b62b547218037120d8d73865
+FormalConjectures/ErdosProblems/857.lean
+FormalConjecturesForMathlib/Combinatorics/SetFamily/Sunflower.lean
