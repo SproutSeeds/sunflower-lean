@@ -1,0 +1,26 @@
+name = "FiveJoins"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Sunflower"
+
+[[lean_lib]]
+name = "Specification"
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Relations", "Pack", "Parity", "Quads", "QuadPrice", "Chances", "EraseTest", "Columns", "Mean", "Cosets", "Branch", "Probability", "ChanceBound", "Windows", "EraseUnique", "Seasons", "Erasure", "Expand", "Walk", "Symbols", "Transfer", "Certificate", "OuterRows", "Free", "Padding", "Outer", "Bundle", "Scored", "Compose", "Quota", "Marked", "Masks", "Join", "Search", "Seed", "Markers", "MatrixScreen", "OuterTable", "Tiles", "Nest", "CapGeometry", "CapLift", "CapLists", "CapWalk", "ArcLists", "Ternary", "Rainbow", "CapRate", "ArcPaint", "ArcPack", "ArcTotals", "ArcRate", "NestArcs", "Slots", "GroupWalk", "BinaryModes", "BinaryBook", "BinaryAlign", "Prices", "Alphabet", "Decorate", "Coupling", "Recover", "Decode", "Asymptotic", "StepRate", "Convention", "BinaryEmit", "Capacity", "CapBridge", "AffineBound", "Rail", "RailJoin", "RailGate", "RailPay", "RailAlphabet", "Wiring", "Pool", "PriceProof", "PortLabels", "JunctionProof", "TransferProof"]
+
+[[lean_lib]]
+name = "Bands"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

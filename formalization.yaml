@@ -1,0 +1,70 @@
+version: "v0.4"
+project:
+  name: "Five joins for three-petal sunflowers and a growth rate above 1.5742607028659"
+  authors: ["Cody Mitchell"]
+  responsible_maintainers: ["Cody Mitchell"]
+  license: Apache-2.0
+  description: >-
+    For every sufficiently large n there is a family of more than
+    1.5742607028659^n subsets of n points in which no three distinct
+    members have equal pairwise intersections. The common intersection
+    may be empty. The limsup of the nth root of the maximum family size
+    is strictly greater than 1.5742607028659.
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05D05", "05D40"]
+sources:
+  - title: "Five joins for three-petal sunflowers and a growth rate above 1.5742607028659"
+    authors: ["Cody Mitchell"]
+    type: preprint
+    relationship: formalizes
+    id: "https://doi.org/10.5281/zenodo.25673904"
+    note: "The theorem on page 1, with the construction and final count in Sections 2 to 7."
+  - title: "Erdős Problem 857"
+    type: website
+    relationship: background
+    id: "https://www.erdosproblems.com/857"
+  - title: "Erdős–Szemerédi 3-sunflower-free capacity"
+    type: website
+    relationship: background
+    id: "https://teorth.github.io/optimizationproblems/constants/49a.html"
+    note: "The limsup here is the capacity on page 49a. The paper and NOTICE give the prior construction references."
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.25586313"
+    relationship: builds-on
+    note: "Earlier construction and reusable coding lemmas. The five joins and the ten-point price are proved here."
+  - id: "https://github.com/stedellafiore/sunflower-lean/tree/d7abd36b21b9ba027e3d421a125535dccd6275b7"
+    relationship: builds-on
+    note: "Sunflower.lean and Sunflower/ are copied intact with their Apache 2.0 licence. Convention.lean identifies the finite maximum with Sunflower.sp."
+status:
+  scope: >-
+    Both parts of the main theorem in one conjunction. No effective cutoff is claimed.
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "Codex"
+      tool_setup: >-
+        Interactive mathematical research, Lean 4.37.0, Mathlib, Python,
+        local proof exports and kernel checks.
+  notes: >-
+    Cody Mitchell directed the research and publication. AI systems contributed
+    substantially to the mathematical arguments, proof development, checks,
+    exposition and preparation for verification. The original division of work
+    by lemma, model and time was not recorded. See NOTICE for earlier sources.
+fidelity:
+  divergences: >-
+    The ground set is Fin n. An injective tuple represents three distinct
+    members. Equal pairwise intersections are expressed by a single finite set
+    I, which may be empty. The real reciprocal at zero has no effect on the
+    limsup. Both the maximum formulation and a family witness are supplied.
+review:
+  status: unchecked
+  notes: "Local checks and automated proof review only. No independent human review or registry decision is claimed."
+alignment:
+  namespace: Problem857
+  statements:
+    - {source: "Page 1, capacity and eventual family size", lean: Problem857.five_joins, module: Solution}

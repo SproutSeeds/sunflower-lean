@@ -1,0 +1,43 @@
+Five joins for three-petal sunflowers and a growth rate above 1.5742607028659 (Lean companion)
+Copyright 2026 Cody Mitchell. Apache License, Version 2.0. See LICENSE.
+
+Sunflower.lean and the nine Lean files in Sunflower/ are unchanged copies from
+Stefano Della Fiore, Improved bounds for the Erdős–Szemerédi sunflower problem.
+https://github.com/stedellafiore/sunflower-lean/tree/d7abd36b21b9ba027e3d421a125535dccd6275b7
+See UPSTREAM-LICENSE and the sources listed in REFERENCES.md.
+The toolchain and dependency revisions also follow that project.
+
+For the forcing convention see Formal Conjectures, Copyright 2026 The Formal
+Conjectures Authors, Apache License, Version 2.0.
+https://github.com/google-deepmind/formal-conjectures/blob/d4399c9755950c03b62b547218037120d8d73865/FormalConjectures/ErdosProblems/857.lean
+Specification.lean uses an explicit finite tuple and a maximum over finite
+families. Convention.lean identifies the threshold with the maximum plus one.
+
+Mathematical inputs and changes
+
+The hexads and the 187 masks are reconstructed from the eleven-point affine
+family. The walk with 240 records modifies these masks. For the earlier
+constructions and erasure ideas see the sources described in the paper and
+https://teorth.github.io/optimizationproblems/constants/49a.html
+https://github.com/joshua17-create/sunflower-lower-bound/tree/6e34d78ab482
+https://doi.org/10.5281/zenodo.25246624
+https://doi.org/10.5281/zenodo.25446856
+https://doi.org/10.5281/zenodo.25523940
+The 27 masks use the construction of Deuber, Erdős, Gunderson, Kostochka
+and Meyer with coordinates 0 and 4 exchanged.
+https://doi.org/10.1006/jcta.1997.2778
+https://teorth.github.io/optimizationproblems/constants/4a.html
+
+The ternary point sets in CapLists.lean are derived from ZeHua Lu,
+A constructive lower bound for the growth constant of ternary cap sets,
+version 2, seven-dimensional template and ancillary tables.
+https://arxiv.org/abs/2611.30110v2
+https://arxiv.org/src/2611.30110v2/anc/tables.json
+For the ordinary set use nonzero ordinary entries and ordinary isolated points.
+Use nonzero marked entries with any present plus and minus values nonzero.
+Exclude 4, 8, 972 and 1944 from the marked set. Coordinates are read from
+least to most significant ternary digit. Both point sets and their required
+cross condition are checked from scratch in this project.
+
+Based on the earlier Lean companion by Cody Mitchell.
+https://doi.org/10.5281/zenodo.25586313
