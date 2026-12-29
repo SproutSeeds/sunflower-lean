@@ -7,7 +7,9 @@ Lean 4 formalization of sunflower combinatorics, using Mathlib and Aristotle ver
 
 ## Three-petal capacity · December 2026
 
-The [direct logarithmic pricing proof](https://github.com/SproutSeeds/sunflower-lean/tree/erdos-857-log-prices-v1.0.0) establishes a strict lower bound of **1.5860586704673303540600560969**. It refines Eric Naslund's certificate at fixed weights. [Preprint](https://doi.org/10.5281/zenodo.25736428) · [Lean archive](https://doi.org/10.5281/zenodo.25736430) · [Release and checksums](https://github.com/SproutSeeds/sunflower-lean/releases/tag/erdos-857-log-prices-v1.0.0)
+The [direct logarithmic pricing proof](https://github.com/SproutSeeds/sunflower-lean/tree/erdos-857-log-prices-v1.0.1) establishes a strict lower bound of **1.5860586704673303540600560969**. It refines Eric Naslund's certificate at fixed weights. [Preprint](https://doi.org/10.5281/zenodo.25736890) · [Lean archive](https://doi.org/10.5281/zenodo.25736430) · [Release and checksums](https://github.com/SproutSeeds/sunflower-lean/releases/tag/erdos-857-log-prices-v1.0.1)
+
+I thank Rob Osterman for collaborating on the computational search and for drawing my attention to Naslund’s certificate.
 
 ## Purpose
 
