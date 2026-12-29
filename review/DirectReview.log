@@ -1,0 +1,8 @@
+'Shannon.Flower.Wide.Direct.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shannon.Flower.Wide.Direct.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shannon.Flower.Wide.Direct.exactCheck' depends on axioms: [propext]
+'Shannon.Flower.Wide.DirectPrice.logcheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+Shannon.Flower.Wide.Direct.ordinary :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ ι f F, SunflowerFree F ∧ 1.5860586704673303540600560969 ^ n < ↑(Fintype.card ι)
+Shannon.Flower.Wide.Direct.improved : 1.5860586704673303540600560969 < capacity S2
+Shannon.Flower.Wide.Direct.strict_gain : 1.5860584602998442079668492840 < 1.5860586704673303540600560969

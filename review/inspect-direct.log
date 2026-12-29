@@ -1,0 +1,3 @@
+PASS 4 distinct theorem declarations present
+PASS no LcmBridge.Law name in exported proof closure
+PASS axioms exactly Classical.choice Quot.sound propext

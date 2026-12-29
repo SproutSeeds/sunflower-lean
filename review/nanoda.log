@@ -1,0 +1,5 @@
+SHA256 4bdf15e46b120b7f7a62a7551e6eb743cb19c68bede6c3f11a5096a2b55b5609
+Checked 31694 declarations with no errors
+Local process peak sample 8327 MiB
+PASS nanoda axioms Classical.choice Quot.sound propext
+PASS nanoda direct.jsonl

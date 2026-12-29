@@ -1,0 +1,6 @@
+PASS 15 groups, 1263 upper and strict reciprocal brackets
+PASS upper prices are the least possible integers at this scale
+PASS savings, terminal debit and target 15860586704673303540600560969 / 10^28
+Top three positions 176 175 152 share in basis points rounded down 7522
+Rounding loss in log units is less than 77157447741359178937/100000000000000000000000000000000000000 which is below 7.72e-19
+Input SHA256 17ab7cab0e3847796c32a7a5cb883574f4d7403a7223eb751873808279e1232a

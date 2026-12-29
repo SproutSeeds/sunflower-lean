@@ -1,0 +1,36 @@
+% Shared article style. Requires pdfLaTeX.
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor}
+\usepackage[left=1.035in,right=1.035in,top=1.04in,bottom=1.02in,headheight=16pt]{geometry}
+\definecolor{pine}{HTML}{115648}
+\definecolor{muted}{HTML}{445C57}
+\usepackage[colorlinks=true,urlcolor=pine,linkcolor=pine,citecolor=pine]{hyperref}
+\hypersetup{pdfauthor={Cody Mitchell},pdfsubject={Extremal combinatorics, Erdős problem 857}}
+\providecommand{\problemnumber}{857}
+\providecommand{\edition}{Preprint v1}
+\providecommand{\issued}{29 December 2026}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{pine}\small\textsc{\seriesname}}
+\fancyhead[R]{\color{muted}\small \issued}
+\fancyfoot[L]{\color{muted}\small\textsf{\edition \enspace / \enspace Erd\H os problem \problemnumber}}
+\fancyfoot[R]{\color{pine}\thepage\enspace /\enspace \pages}
+\renewcommand{\headrulewidth}{.25pt}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.02}
+\newcommand{\F}{\mathcal F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\topic}[2]{\pdfbookmark[1]{#2}{#2}{\raggedright\huge\bfseries #1\par}\vspace{4pt}}
+\newcommand{\lab}[1]{{\color{pine}\bfseries #1\enspace}}
+\newcommand{\hook}[1]{\vfill{\color{muted}\small\textsf{Lean}\enspace\texttt{#1}\par}}
+\newcommand{\proofend}{\hfill\ensuremath{\square}}
+\newcommand{\authorline}{{\large Cody Mitchell}\par\vspace{3pt}}
+\raggedbottom

@@ -1,0 +1,12 @@
+Shannon capacity of hypergraphs
+Copyright 2026 Eric Naslund
+
+The Apache License, Version 2.0 covers the original Lean development,
+documentation and certificate data in this repository.
+
+Direct logarithmic pricing for three-petal sunflower capacity
+Copyright 2026 Cody Mitchell
+
+This extension of Eric Naslund's proof supplies new price comparisons,
+subtotals, and a terminal log bound. The upstream Lean project and its
+original certificate are fetched separately and used unchanged.
