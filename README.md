@@ -1,8 +1,8 @@
 # Direct logarithmic pricing for three-petal sunflower capacity
 
-Cody Mitchell · 29 December 2026 · Version 1.0.0
+Cody Mitchell · 29 December 2026 · Article 1.0.1 · Lean archive 1.0.0
 
-[Preprint](https://doi.org/10.5281/zenodo.25736428) · [Lean archive with exported proof](https://doi.org/10.5281/zenodo.25736430) · [Original certificate](https://github.com/enaslund/shannon-capacity-of-hypergraphs/blob/6e1c7b0092eb838bd6e2e02209f1ab9603ddad59/formalizations/2026-12-28-capset-sunflower-bound/Shannon/SunCertificate.lean#L47-L53)
+[Preprint](https://doi.org/10.5281/zenodo.25736890) · [Lean archive with exported proof](https://doi.org/10.5281/zenodo.25736430) · [Original certificate](https://github.com/enaslund/shannon-capacity-of-hypergraphs/blob/6e1c7b0092eb838bd6e2e02209f1ab9603ddad59/formalizations/2026-12-28-capset-sunflower-bound/Shannon/SunCertificate.lean#L47-L53)
 
 For every sufficiently large n, there is a family of more than **1.5860586704673303540600560969ⁿ** distinct subsets of an n-element set avoiding three distinct members with equal pairwise intersections. The core may be empty. The stronger capacity statement says that the limiting nth root of the maximum size is **strictly greater than 1.5860586704673303540600560969**. The decimal is exact. The exact capacity remains unknown.
 
@@ -48,5 +48,9 @@ bash replay.sh "$project"
 The script verifies 261 upstream files by SHA-256, builds the two imported modules, compiles the extension in a new temporary directory, re-extracts every weight and reference, checks the prices and replays the fresh export. It prints the directory and the hash. Pass `--source-check` as a second argument to check the input files only. Pass `--built` to reuse an already built upstream project with the same pins. The release check used this mode with an empty extension build directory. The rebuilt export matched [the archived digest](review/direct.sha256) byte for byte. If a new export differs, compare the inputs and toolchain and replay it before drawing conclusions.
 
 ## Credit and scope
+
+I thank Rob Osterman for collaborating with me on the computational search for three-petal sunflowers. He brought Eric Naslund’s certificate to my attention and helped identify repricing as a promising direction. That led me to study the logarithmic costs in the December 28 certificate.
+
+Version 1.0.1 adds the acknowledgment to the paper. The mathematical statements and the Lean archive are unchanged.
 
 The upstream project is Eric Naslund's work. This extension uses its Apache 2.0 terms. See [NOTICE](NOTICE) and [LICENSE](LICENSE). The paper is licensed CC BY 4.0. AI systems contributed substantially to the research, formalization, verification and writing. Both checkers ran locally. External human peer review remains open.

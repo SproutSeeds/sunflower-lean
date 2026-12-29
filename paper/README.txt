@@ -1,6 +1,6 @@
 Direct logarithmic pricing for three-petal sunflower capacity
-Cody Mitchell, 29 December 2026, version 1.0.0
-Paper DOI https://doi.org/10.5281/zenodo.25736428
+Cody Mitchell, 29 December 2026, version 1.0.1
+Paper DOI https://doi.org/10.5281/zenodo.25736890
 Lean archive https://doi.org/10.5281/zenodo.25736430
 
 The paper and its source are licensed under Creative Commons Attribution 4.0.
@@ -19,3 +19,8 @@ To regenerate and verify the table, use Python 3 and ReportLab.
 Supply the root of the extracted Lean archive to check the data.
 
 python3 totals.py /path/to/extracted-lean
+
+Acknowledgment
+I thank Rob Osterman for collaborating with me on the computational search for three-petal sunflowers. He brought Eric Naslund’s certificate to my attention and helped identify repricing as a promising direction. That led me to study the logarithmic costs in the December 28 certificate.
+
+This edition adds the acknowledgment. The mathematics and Lean archive are unchanged.
